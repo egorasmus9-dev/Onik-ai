@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090b16">
+<title>Onik by AI</title>
+<style>
+:root{--bg:#090b16;--panel:#111528;--panel2:#171d34;--line:#29304d;--text:#f4f6ff;--muted:#9ba5c4;--a:#8b5cf6;--b:#22d3ee;--pink:#ec4899}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 15% 0%,#24204d 0,transparent 38%),radial-gradient(ellipse at 95% 15%,#12334b 0,transparent 30%),var(--bg);color:var(--text);font:15px/1.5 Inter,system-ui,Arial,sans-serif;min-height:100vh}
+header{max-width:1120px;margin:auto;padding:22px 22px 12px;display:flex;align-items:center;justify-content:space-between;gap:15px}.brand{display:flex;align-items:center;gap:12px;font-weight:850;font-size:21px;letter-spacing:-.7px}.logo{width:42px;height:42px;border-radius:14px;background:linear-gradient(135deg,var(--a),var(--b));display:grid;place-items:center;font-size:22px;box-shadow:0 8px 30px #7656ed55}.tag{color:#c4b5fd;font-size:12px;border:1px solid #6550a4;padding:6px 10px;border-radius:99px}
+main{max-width:1120px;margin:20px auto;padding:0 22px 60px}.hero{text-align:center;padding:36px 10px 30px}.eyebrow{color:#a5b4fc;font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:11px}.hero h1{font-size:clamp(38px,7vw,66px);line-height:1.04;letter-spacing:-2.8px;margin:13px 0;background:linear-gradient(100deg,#fff 15%,#c4b5fd 50%,#67e8f9);color:transparent;background-clip:text}.hero p{color:var(--muted);max-width:550px;margin:0 auto}.tabs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:22px 0 20px}.tab{border:1px solid var(--line);background:#111528;color:#b9c2df;padding:10px 17px;border-radius:12px;font-weight:700;cursor:pointer}.tab.active{background:linear-gradient(110deg,#7048d9,#176e8a);border-color:transparent;color:white}.panel{background:linear-gradient(145deg,#141a30ee,#0e1325ee);border:1px solid var(--line);border-radius:22px;padding:clamp(18px,4vw,30px);box-shadow:0 18px 60px #0004}.section{display:none}.section.active{display:block}.section h2{font-size:24px;margin:0 0 5px;letter-spacing:-.6px}.sub{color:var(--muted);margin:0 0 22px}.fieldlabel{display:block;color:#d9def2;font-size:13px;font-weight:700;margin:16px 0 8px}textarea,input,select{width:100%;background:#090e1e;border:1px solid #303957;border-radius:12px;color:white;padding:13px 14px;font:inherit;outline:none}textarea{min-height:116px;resize:vertical}textarea:focus,input:focus,select:focus{border-color:#8b5cf6;box-shadow:0 0 0 3px #8b5cf622}.row{display:grid;grid-template-columns:1fr 1fr;gap:13px}.btn{border:0;border-radius:12px;padding:12px 18px;background:linear-gradient(100deg,#8255ef,#257eaa);color:white;font-weight:800;font-size:14px;cursor:pointer;margin-top:16px;box-shadow:0 8px 22px #5736b544}.btn:hover{filter:brightness(1.12);transform:translateY(-1px)}.btn:disabled{opacity:.55;cursor:wait;transform:none}.secondary{background:#202944;border:1px solid #394464;box-shadow:none}.result{margin-top:18px;border:1px dashed #475477;background:#0a1020;border-radius:14px;padding:16px;min-height:54px;color:#dce4ff}.muted{color:var(--muted);font-size:12px}.imageout{display:none;margin-top:18px;width:100%;max-height:560px;object-fit:contain;border-radius:16px;background:#080b14;border:1px solid var(--line)}.wordout{font-size:clamp(22px,5vw,34px);font-weight:850;letter-spacing:.4px;overflow-wrap:anywhere}.worditem{padding:14px 0;border-bottom:1px solid #28304a}.worditem:last-child{border:0}.wordnum{color:#8b9abb;font-size:11px;text-transform:uppercase;letter-spacing:1.5px}.telegram{background:linear-gradient(135deg,#102e4b,#101c38);border:1px solid #24618a;border-radius:16px;padding:18px;margin-top:18px}.telegram h3{margin:0 0 5px}.telegram p{color:#b7c7dc;margin:0}.foot{text-align:center;color:#75809e;font-size:12px;margin:28px 0 0}.notice{font-size:12px;color:#aab5d1;margin-top:12px;line-height:1.55}.pill{display:inline-block;border-radius:99px;padding:4px 9px;background:#27204a;color:#c4b5fd;font-size:11px;margin-left:7px}
+@media(max-width:600px){header{padding:16px}.row{grid-template-columns:1fr}.hero{padding-top:26px}.panel{border-radius:17px}.tag{display:none}}
+</style>
+</head>
+<body>
+<header><div class="brand"><div class="logo">✦</div><span>Onik <span style="color:#9b8af7">by AI</span></span></div><div class="tag">CREATIVE AI STUDIO</div></header>
+<main>
+<section class="hero"><div class="eyebrow">Твоя творческая лаборатория</div><h1>Идеи становятся реальностью</h1><p>Создавай изображения, придумывай необычные слова и делись результатами — всё в одном месте.</p></section>
+<nav class="tabs"><button class="tab active" data-tab="images">✧ Генератор картинок</button><button class="tab" data-tab="words">⌘ 3 случайных слова</button><button class="tab" data-tab="telegram">➤ Поделиться</button></nav>
+<div class="panel">
+<section class="section active" id="images"><h2>Генератор изображений <span class="pill">AI</span></h2><p class="sub">Опиши, что хочешь увидеть. Чем подробнее описание, тем точнее результат.</p>
+<label class="fieldlabel" for="prompt">Твоё описание</label><textarea id="prompt" placeholder="Например: футуристический город на облаках, неоновые вывески, рассвет, кинематографичный стиль..."></textarea>
+<div class="row"><div><label class="fieldlabel" for="style">Стиль</label><select id="style"><option value="">Автоматически</option><option>Фотореализм</option><option>Аниме</option><option>3D render</option><option>Пиксель-арт</option><option>Киберпанк</option><option>Мультфильм</option><option>Акварель</option></select></div><div><label class="fieldlabel" for="ratio">Формат</label><select id="ratio"><option value="1:1">Квадрат 1:1</option><option value="16:9">Широкий 16:9</option><option value="9:16">Вертикальный 9:16</option></select></div></div>
+<button class="btn" id="generate">✦ Создать изображение</button><div class="result" id="imageStatus">Здесь появится результат генерации.</div><img class="imageout" id="imageOut" alt="Сгенерированное изображение">
+<p class="notice">Генерация работает через защищённый сервер Onik by AI. API-ключ хранится только на сервере и не попадает в браузер. Для работы открой сайт по адресу сервера, а не как локальный файл file://.</p>
+<button class="btn secondary" id="downloadImage" style="display:none">⬇ Сохранить изображение</button>
+</section>
+<section class="section" id="words"><h2>Генератор трёх слов</h2><p class="sub">Три случайных слова на выбранном языке — или смешай языки.</p>
+<label class="fieldlabel" for="language">Язык</label><select id="language"><option value="mix">Любые языки (смешать)</option><option value="ru">Русский</option><option value="en">Английский</option><option value="kk">Қазақша</option><option value="es">Español</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="ar">العربية</option><option value="it">Italiano</option><option value="tr">Türkçe</option><option value="zh">中文</option></select>
+<button class="btn" id="makeWords">⟳ Сгенерировать 3 слова</button><div class="result" id="wordsResult" aria-live="polite">Нажми на кнопку, чтобы получить три слова.</div><button class="btn secondary" id="copyWords">Скопировать слова</button></section>
+<section class="section" id="telegram"><h2>Поделиться с друзьями</h2><p class="sub">Отправь сообщение о проекте Onik by AI через удобный мессенджер.</p>
+<div class="telegram"><h3>🤦‍♂️🥺 Создано Onik by AI</h3><p>Готовый текст для отправки друзьям или публикации в своём канале.</p>
+<button class="btn" id="shareTelegram">➤ Отправить в Telegram</button>
+<button class="btn" id="shareWhatsApp" style="background:linear-gradient(100deg,#128c50,#20b968)">◉ Отправить в WhatsApp</button>
+<button class="btn secondary" id="nativeShare">↗ Другие способы отправки</button>
+</div>
+<div class="result" style="margin-top:16px">Мессенджер откроется с подготовленным сообщением. Перед отправкой выбери чат и подтверди отправку. Сайт не отправляет сообщения без твоего согласия.</div>
+<button class="btn secondary" id="copyTelegram">Скопировать сообщение</button>
+</section>
+</div>
+<div class="foot">© 2026 Onik by AI · Создавай без границ</div>
+</main>
+<script>
+const tabs=document.querySelectorAll('.tab');
+tabs.forEach(t=>t.addEventListener('click',()=>{tabs.forEach(x=>x.classList.toggle('active',x===t));document.querySelectorAll('.section').forEach(s=>s.classList.toggle('active',s.id===t.dataset.tab));}));
+const IMAGE_API_URL = '/api/generate'; // API-ключ хранится только на сервере.
+const statusBox=document.getElementById('imageStatus'), imageOut=document.getElementById('imageOut');
+document.getElementById('generate').addEventListener('click',async()=>{
+ const prompt=document.getElementById('prompt').value.trim(),style=document.getElementById('style').value,ratio=document.getElementById('ratio').value;
+ if(!prompt){statusBox.textContent='Сначала напиши описание изображения.';return;}
+ const btn=document.getElementById('generate'),saveBtn=document.getElementById('downloadImage');btn.disabled=true;btn.textContent='Создаём...';statusBox.textContent='AI создаёт изображение. Это может занять некоторое время.';imageOut.style.display='none';saveBtn.style.display='none';
+ try{const res=await fetch(IMAGE_API_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({prompt,style,ratio})});const data=await res.json().catch(()=>({}));if(!res.ok)throw new Error(data.error||'Ошибка сервера '+res.status);if(!data.imageDataUrl)throw new Error('Сервер не вернул изображение');imageOut.src=data.imageDataUrl;imageOut.style.display='block';saveBtn.style.display='inline-block';statusBox.textContent='Готово! Изображение создано.';}
+ catch(e){statusBox.textContent='Не удалось создать изображение: '+e.message+' Проверь, что сайт открыт с адреса работающего сервера.';}finally{btn.disabled=false;btn.textContent='✦ Создать изображение';}
+});
+document.getElementById('downloadImage').addEventListener('click',()=>{if(!imageOut.src)return;const a=document.createElement('a');a.href=imageOut.src;a.download='onik-ai-image.png';document.body.appendChild(a);a.click();a.remove();});
+const vocab={
+ru:['звезда','облако','приключение','молния','космос','мечта','океан','свет','тайна','кристалл','ветер','планета','радуга','сокровище','снег','город'],
+en:['starlight','wonder','journey','whisper','ocean','dream','thunder','moon','forest','spark','adventure','crystal','horizon','butterfly','comet','sunrise'],
+kk:['жұлдыз','арман','мейірім','аспан','теңіз','жарық','саяхат','жел','кітап','бақыт','табиғат','достық','жаңбыр','күн','ай','орман'],
+es:['estrella','sueño','viaje','mariposa','océano','luz','bosque','misterio','cielo','aventura'],
+fr:['étoile','rêve','voyage','océan','lumière','forêt','mystère','papillon','soleil','nuage'],
+de:['Stern','Traum','Reise','Wald','Licht','Geheimnis','Himmel','Wolke','Abenteuer','Meer'],
+ja:['星','夢','空','海','光','森','旅','風','月','花'],
+ko:['별','꿈','하늘','바다','빛','숲','여행','바람','달','꽃'],
+ar:['نجمة','حلم','سماء','بحر','نور','غابة','رحلة','قمر','زهرة','رياح'],
+it:['stella','sogno','viaggio','mare','luce','foresta','mistero','cielo','fiore','vento'],
+tr:['yıldız','rüya','gökyüzü','deniz','ışık','orman','yolculuk','ay','çiçek','rüzgar'],
+zh:['星星','梦想','天空','海洋','光','森林','旅行','月亮','花朵','风']
+};
+const names={ru:'Русский',en:'English',kk:'Қазақша',es:'Español',fr:'Français',de:'Deutsch',ja:'日本語',ko:'한국어',ar:'العربية',it:'Italiano',tr:'Türkçe',zh:'中文'};
+let lastWords='';
+document.getElementById('makeWords').addEventListener('click',()=>{
+ const lang=document.getElementById('language').value,keys=lang==='mix'?Object.keys(vocab):[lang],out=[];
+ while(out.length<3){const k=keys[Math.floor(Math.random()*keys.length)],w=vocab[k][Math.floor(Math.random()*vocab[k].length)];if(!out.some(x=>x.word===w))out.push({word:w,lang:k});}
+ lastWords=out.map(x=>x.word).join(' · ');
+ document.getElementById('wordsResult').innerHTML=out.map((x,i)=>`<div class="worditem"><div class="wordnum">Слово ${i+1} · ${names[x.lang]}</div><div class="wordout" dir="${x.lang==='ar'?'rtl':'auto'}"></div></div>`).join('');
+ [...document.querySelectorAll('.wordout')].forEach((el,i)=>el.textContent=out[i].word);
+});
+document.getElementById('copyWords').addEventListener('click',async()=>{if(!lastWords)return alert('Сначала сгенерируй слова.');await navigator.clipboard.writeText(lastWords);alert('Слова скопированы!');});
+const telegramText='🤦‍♂️🥺 Создано Onik by AI';
+document.getElementById('shareTelegram').addEventListener('click',()=>{location.href='https://t.me/share/url?url='+encodeURIComponent('https://t.me/')+'&text='+encodeURIComponent(telegramText);});
+document.getElementById('shareWhatsApp').addEventListener('click',()=>{window.open('https://wa.me/?text='+encodeURIComponent(telegramText),'_blank');});
+document.getElementById('nativeShare').addEventListener('click',async()=>{if(navigator.share){try{await navigator.share({title:'Onik by AI',text:telegramText});}catch(e){}}else{window.open('https://wa.me/?text='+encodeURIComponent(telegramText),'_blank');}});
+document.getElementById('copyTelegram').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(telegramText);alert('Сообщение скопировано!');}catch(e){alert('Не удалось скопировать автоматически. Выдели текст вручную: '+telegramText);}});
+</script>
+</body></html>
